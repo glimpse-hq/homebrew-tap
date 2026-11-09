@@ -1,6 +1,6 @@
 cask "glimpse" do
-  version "1.4.4"
-  sha256 "740a96320b5f8f695dea8720a703e49e93f20d974488a49b0e15177bf91c69db"
+  version "1.4.5"
+  sha256 "76917416473987756ac52493becbf60aaab15f3adbf00873f739b9efe280a304"
 
   url "https://github.com/glimpse-hq/Glimpse/releases/download/v#{version}/Glimpse_#{version}_universal.dmg"
   name "Glimpse"
